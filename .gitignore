@@ -1,0 +1,9 @@
+# 許可リスト方式: すべて除外して、公開するものだけを許可する
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/assets/
+!/favicon.svg
+!/LICENSE
+!/README.md
